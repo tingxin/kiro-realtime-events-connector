@@ -1,0 +1,8 @@
+# 部署时产生的资源 ID 和密钥, 不要提交
+deploy/state.env
+*.env
+
+# 编译产物和本地数据
+receiver-mysql/kiro-receiver
+*.jsonl
+*.jsonl.gz
